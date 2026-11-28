@@ -13,7 +13,7 @@ export const vistaDashboard = async (req, res) => {
     try {
         // Le solicitamos al modelo de productos todos los productos (activos e inactivos)
         const [rows] = await ProductModels.selectAllProducts();
-
+        console.log("Resultado de rows:", rows);
         res.render("dashboard", {
             products: rows,
             categorias: categoriasValidas

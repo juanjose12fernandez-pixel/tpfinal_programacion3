@@ -33,8 +33,8 @@ export const getAllProducts = async (req, res) => {
     try {
 
         // El controlador llama al modelo y espera a que la promesa se resuelva
-        const [rows, tables] = await ProductModels.selectAllProducts();
-
+        const [rows] = await ProductModels.selectAllProducts();
+        console.log()
 
         // Optimizacion 3: Respuesta mas limpia con codigo semantico
         if (rows.length === 0) {
